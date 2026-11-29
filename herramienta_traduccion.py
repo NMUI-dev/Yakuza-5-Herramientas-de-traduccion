@@ -733,6 +733,11 @@ def _cadena(b, q):
 
 
 def aplicar_extra(salida_data, d_en, tr):
+    global POR_ESCENA
+    # (28-11) trabajo/nombres_por_escena.json: {"<archivo .msg>|<nombre inglés>": "<nombre español>"} manda sobre la traducción general
+    # (29-11, v1.0.11) los del paquete van en datos/; los de trabajo/ (los que cambie el usuario) mandan sobre ellos
+    POR_ESCENA = dict(json_leer(os.path.join(DATOS, 'nombres_por_escena.json')) or {})
+    POR_ESCENA.update(json_leer(os.path.join(TRABAJO, 'nombres_por_escena.json')) or {})
     xs = json_leer(EXTRA) or []
     if not xs: return
     por = collections.defaultdict(list)
@@ -757,6 +762,8 @@ def aplicar_extra(salida_data, d_en, tr):
         b = bytearray(open(p, 'rb').read()); cambio = False
         for x in v:
             es = _es_extra(x, tr)
+            # (28-11) nombre distinto en ESTA conversación (mismo nombre inglés, otra persona: «Dancer» = Bailarín o Bailarina)
+            es = POR_ESCENA.get(a + '|' + x['t'], es)
             if es is None or es == x['t']: continue
             q = struct.unpack('>I', b[x['ptr']:x['ptr'] + 4])[0]
             if b[q:b.index(b'\0', q)].decode('utf-8', 'replace') != x['t']: st['nom_distinto'] += 1; continue

@@ -25092,14 +25092,14 @@
 "a": "wdr_par_en_wdr/wdr_en/msg/uid00xxxxxx/uid004901e1.msg",
 "ptr": 4532,
 "t": "Savvy Shopper",
-"es": "Comprador astuto"
+"es": "Compradora astuta"
 },
 {
 "f": "nom",
 "a": "wdr_par_en_wdr/wdr_en/msg/uid00xxxxxx/uid004901e3.msg",
 "ptr": 73352,
 "t": "Savvy Shopper",
-"es": "Comprador astuto"
+"es": "Compradora astuta"
 },
 {
 "f": "nom",
@@ -29817,7 +29817,7 @@
 "a": "wdr_par_en_wdr/wdr_en/msg/uid01xxxxxx/uid01020b6c.msg",
 "ptr": 57020,
 "t": "Date",
-"es": "Fecha"
+"es": "Date"
 },
 {
 "f": "nom",
@@ -31014,7 +31014,7 @@
 "a": "wdr_par_en_wdr/wdr_en/msg/uid01xxxxxx/uid01020dff.msg",
 "ptr": 10060,
 "t": "Date",
-"es": "Fecha"
+"es": "Date"
 },
 {
 "f": "nom",
@@ -83320,7 +83320,7 @@
 "f": "sub",
 "a": "A1040.csv",
 "t": "Y'ask me, it comes down to the parents. Dig a bit and\nyou'll find they're all chasin' some long lost dream.",
-"es": "Pregúntame a mí, todo se reduce a los padres. Escarba un poco\ny encontrarás que todos persiguen algún sueño perdido."
+"es": "Si me preguntas, todo depende de los padres. Si indagas un poco,\nverás que todos persiguen un sueño perdido hace tiempo."
 },
 {
 "f": "sub",
@@ -83398,7 +83398,7 @@
 "f": "sub",
 "a": "A1050.csv",
 "t": "Y'ask me, it comes down to the parents. Dig a bit and\nyou'll find they're all chasin' some long lost dream.",
-"es": "Pregúntame a mí, todo se reduce a los padres. Escarba un poco\ny encontrarás que todos persiguen algún sueño perdido."
+"es": "Si me preguntas, todo depende de los padres. Si indagas un poco,\nverás que todos persiguen un sueño perdido hace tiempo."
 },
 {
 "f": "sub",
@@ -83680,7 +83680,7 @@
 "f": "sub",
 "a": "A1130.csv",
 "t": "The chairman met Patriarch Madarame of the\nYamagasa Family in Nagasugai for alliance talks.",
-"es": "El presidente se reunió con el Patriarca Madarame\nde la Familia Yamagasa en Nagasugai para conversaciones de alianza."
+"es": "El presidente se reunió en Nagasugai con el Patriarca Madarame\nde la Familia Yamagasa para conversaciones de alianza."
 },
 {
 "f": "sub",
@@ -83980,7 +83980,7 @@
 "f": "sub",
 "a": "A1150.csv",
 "t": "Nothing would make them happier.\nI'm sure of it.",
-"es": "Nada los haría más felices.\nEstoy segura."
+"es": "Nada los haría más felices.\nEstoy seguro."
 },
 {
 "f": "sub",
@@ -87238,7 +87238,7 @@
 "f": "sub",
 "a": "C3010.csv",
 "t": "With time, I'm confident I can make her\nthe most dazzling jewel anyone's ever seen.",
-"es": "Con el tiempo, estoy seguro de que puedo convertirla\nen la joya más deslumbrante que nadie haya visto."
+"es": "Con el tiempo, estoy segura de que puedo convertirla\nen la joya más deslumbrante que nadie haya visto."
 },
 {
 "f": "sub",
@@ -88876,7 +88876,7 @@
 "f": "sub",
 "a": "C3445.csv",
 "t": "So I'm sorry, but there's not a chance\r\nin hell I'm letting you get in Haruka-chan's way.",
-"es": "Así que lo siento, pero no hay\r\nni la más mínima posibilidad de que deje que te interpongas en el camino de Haruka-chan."
+"es": "Así que lo siento, pero no hay ni la más mínima posibilidad\nde que deje que te interpongas en el camino de Haruka-chan."
 },
 {
 "f": "sub",
@@ -89122,7 +89122,7 @@
 "f": "sub",
 "a": "C3500.csv",
 "t": "One of Japan's top record companies has promised\nthe lucky winner of this fierce battle...",
-"es": "Una de las principales discográficas de Japón ha prometido\na la afortunada ganadora de esta feroz batalla..."
+"es": "Una de las principales compañías discográficas de Japón\nle ha prometido a la afortunada ganadora de esta feroz batalla..."
 },
 {
 "f": "sub",
@@ -89812,7 +89812,7 @@
 "f": "sub",
 "a": "C3585.csv",
 "t": "No matter how near or far you are,\nyour feelings can always reach those you love.",
-"es": "No importa qué tan cerca o lejos estén,\nsus sentimientos siempre pueden llegar a quienes aman."
+"es": "No importa qué tan cerca o lejos estén, sus sentimientos\nsiempre pueden llegar a las personas que ustedes aman."
 },
 {
 "f": "sub",
@@ -92692,7 +92692,7 @@
 "f": "sub",
 "a": "E5470.csv",
 "t": "I'll be there.\nWhenever you're ready.",
-"es": "Estaré ahí.\nCuando estés lista."
+"es": "Estaré ahí.\nCuando estés listo."
 },
 {
 "f": "sub",
